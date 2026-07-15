@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Street — Menu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="top-nav container">
+        <a class="brand" href="index.html">Pizza Street</a>
+        <div class="nav-links">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="menu.html" data-i18n="navMenu">Menu</a>
+          <a href="cart.html" data-i18n="navCart">Cart</a>
+          <a href="contacts.html" data-i18n="navContacts">Contacts</a>
+        </div>
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button class="lang-toggle" data-lang="uk">UA</button>
+            <button class="lang-toggle" data-lang="en">EN</button>
+          </div>
+          <a class="cart-pill" href="cart.html">
+            <span data-i18n="navCart">Cart</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container page-space">
+      <section class="section">
+        <div class="section-title">
+          <p class="eyebrow" data-i18n="menuPageLabel">Menu</p>
+          <h1 data-i18n="menuPageTitle">Taste the street flavor</h1>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Menu categories">
+          <button class="filter-chip active" data-filter="all" data-i18n="filterAll">All</button>
+          <button class="filter-chip" data-filter="pizza" data-i18n="filterPizza">Pizza</button>
+          <button class="filter-chip" data-filter="snack" data-i18n="filterSnacks">Snacks</button>
+          <button class="filter-chip" data-filter="drink" data-i18n="filterDrinks">Drinks</button>
+        </div>
+
+        <div class="cards-grid menu-grid">
+          <article class="menu-card menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80" alt="Margherita Pizza" />
+            <div class="card-body">
+              <h3 data-i18n="itemMargheritaTitle">Margherita</h3>
+              <p data-i18n="itemMargheritaText">Tomato sauce, mozzarella, basil and olive oil.</p>
+              <div class="card-footer">
+                <span>$12.50</span>
+                <button class="link-btn add-to-cart-btn" data-name="Margherita" data-price="12.50" data-image="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80" data-i18n="addToCart">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1620374645494-0f1a7b4ec8ca?auto=format&fit=crop&w=900&q=80" alt="Pepperoni Pizza" />
+            <div class="card-body">
+              <h3 data-i18n="itemPepperoniTitle">Pepperoni</h3>
+              <p data-i18n="itemPepperoniText">Pepperoni, mozzarella and a spicy tomato base.</p>
+              <div class="card-footer">
+                <span>$14.90</span>
+                <button class="link-btn add-to-cart-btn" data-name="Pepperoni" data-price="14.90" data-image="https://images.unsplash.com/photo-1620374645494-0f1a7b4ec8ca?auto=format&fit=crop&w=900&q=80" data-i18n="addToCart">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-item" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1534308983491-4fabb1a015ee?auto=format&fit=crop&w=900&q=80" alt="Vegetable Pizza" />
+            <div class="card-body">
+              <h3 data-i18n="itemVeggieTitle">Garden Delight</h3>
+              <p data-i18n="itemVeggieText">Mushrooms, peppers, onions and creamy cheese.</p>
+              <div class="card-footer">
+                <span>$13.80</span>
+                <button class="link-btn add-to-cart-btn" data-name="Garden Delight" data-price="13.80" data-image="https://images.unsplash.com/photo-1534308983491-4fabb1a015ee?auto=format&fit=crop&w=900&q=80" data-i18n="addToCart">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-item" data-category="snack">
+            <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=900&q=80" alt="Garlic bread bites" />
+            <div class="card-body">
+              <h3 data-i18n="itemBreadTitle">Garlic bread bites</h3>
+              <p data-i18n="itemBreadText">Crispy bread with garlic butter and parmesan.</p>
+              <div class="card-footer">
+                <span>$6.90</span>
+                <button class="link-btn add-to-cart-btn" data-name="Garlic bread bites" data-price="6.90" data-image="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=900&q=80" data-i18n="addToCart">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-item" data-category="snack">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80" alt="Chicken wings" />
+            <div class="card-body">
+              <h3 data-i18n="itemWingsTitle">Spicy wings</h3>
+              <p data-i18n="itemWingsText">Crispy wings with chili honey glaze.</p>
+              <div class="card-footer">
+                <span>$8.40</span>
+                <button class="link-btn add-to-cart-btn" data-name="Spicy wings" data-price="8.40" data-image="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=900&q=80" data-i18n="addToCart">Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-item" data-category="drink">
+            <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=900&q=80" alt="Lemon spritz" />
+            <div class="card-body">
+              <h3 data-i18n="itemDrinkTitle">Lemon spritz</h3>
+              <p data-i18n="itemDrinkText">Fresh citrus, sparkle and cool ice.</p>
+              <div class="card-footer">
+                <span>$4.50</span>
+                <button class="link-btn add-to-cart-btn" data-name="Lemon spritz" data-price="4.50" data-image="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=900&q=80" data-i18n="addToCart">Add to cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Pizza Street</p>
+        <p data-i18n="footerText">Open every day from 11:00 to 23:00.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
