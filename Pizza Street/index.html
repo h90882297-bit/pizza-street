@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Street — Delivery of the best pizza</title>
+    <meta
+      name="description"
+      content="Pizza Street delivers hot pizza, snacks and drinks in a cozy atmosphere."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="top-nav container">
+        <a class="brand" href="index.html">Pizza Street</a>
+        <div class="nav-links">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="menu.html" data-i18n="navMenu">Menu</a>
+          <a href="cart.html" data-i18n="navCart">Cart</a>
+          <a href="contacts.html" data-i18n="navContacts">Contacts</a>
+        </div>
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button class="lang-toggle" data-lang="uk">UA</button>
+            <button class="lang-toggle" data-lang="en">EN</button>
+          </div>
+          <a class="cart-pill" href="cart.html">
+            <span data-i18n="navCart">Cart</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="heroEyebrow">Freshly baked, fast delivery</p>
+            <h1 data-i18n="heroTitle">Pizza that feels like a celebration.</h1>
+            <p class="hero-text" data-i18n="heroText">
+              Explore a tasty menu of pizzas, snacks and drinks prepared with love and served hot.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="menu.html" data-i18n="heroPrimaryBtn">Order now</a>
+              <a class="btn btn-secondary" href="contacts.html" data-i18n="heroSecondaryBtn">Visit us</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-badge" data-i18n="heroBadge">Today’s offer</div>
+            <h3 data-i18n="promoTitle">Double Pepperoni</h3>
+            <p data-i18n="promoText">Two layers of cheese, pepperoni and smoky sauce.</p>
+            <span class="offer-price">$14.90</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container highlights">
+        <div class="section-title">
+          <p class="eyebrow" data-i18n="featuresLabel">Why clients love us</p>
+          <h2 data-i18n="featuresTitle">A cozy experience from the first bite</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3 data-i18n="featureOneTitle">30 min delivery</h3>
+            <p data-i18n="featureOneText">Hot pizza arrives at your door quickly and safely.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="featureTwoTitle">Fresh ingredients</h3>
+            <p data-i18n="featureTwoText">Every dish is prepared with seasonal ingredients and aromatic herbs.</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="featureThreeTitle">Loyalty program</h3>
+            <p data-i18n="featureThreeText">Collect points and get free drinks or desserts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container featured-menu">
+        <div class="section-title">
+          <p class="eyebrow" data-i18n="menuPreviewLabel">Our best-selling dishes</p>
+          <h2 data-i18n="menuPreviewTitle">Popular right now</h2>
+        </div>
+        <div class="cards-grid menu-preview-grid">
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80" alt="Pizza" />
+            <div class="card-body">
+              <h3 data-i18n="previewOneTitle">Margherita</h3>
+              <p data-i18n="previewOneText">Tomato sauce, mozzarella, basil and olive oil.</p>
+              <div class="card-footer">
+                <span>$12.50</span>
+                <a class="link-btn" href="menu.html" data-i18n="previewBtn">Discover</a>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=900&q=80" alt="Garlic bread" />
+            <div class="card-body">
+              <h3 data-i18n="previewTwoTitle">Garlic bread bites</h3>
+              <p data-i18n="previewTwoText">Crispy bread with garlic butter and parmesan.</p>
+              <div class="card-footer">
+                <span>$6.90</span>
+                <a class="link-btn" href="menu.html" data-i18n="previewBtn">Discover</a>
+              </div>
+            </div>
+          </article>
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?auto=format&fit=crop&w=900&q=80" alt="Sparkling drink" />
+            <div class="card-body">
+              <h3 data-i18n="previewThreeTitle">Lemon spritz</h3>
+              <p data-i18n="previewThreeText">Fresh citrus, sparkle and cool ice.</p>
+              <div class="card-footer">
+                <span>$4.50</span>
+                <a class="link-btn" href="menu.html" data-i18n="previewBtn">Discover</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Pizza Street</p>
+        <p data-i18n="footerText">Open every day from 11:00 to 23:00.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

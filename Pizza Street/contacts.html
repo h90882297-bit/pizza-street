@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizza Street — Contacts</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="top-nav container">
+        <a class="brand" href="index.html">Pizza Street</a>
+        <div class="nav-links">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <a href="menu.html" data-i18n="navMenu">Menu</a>
+          <a href="cart.html" data-i18n="navCart">Cart</a>
+          <a href="contacts.html" data-i18n="navContacts">Contacts</a>
+        </div>
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button class="lang-toggle" data-lang="uk">UA</button>
+            <button class="lang-toggle" data-lang="en">EN</button>
+          </div>
+          <a class="cart-pill" href="cart.html">
+            <span data-i18n="navCart">Cart</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container page-space">
+      <section class="section">
+        <div class="section-title">
+          <p class="eyebrow" data-i18n="contactsLabel">Contacts</p>
+          <h1 data-i18n="contactsTitle">Visit us or order online</h1>
+        </div>
+        <div class="cards-grid contacts-grid">
+          <article class="info-card">
+            <h3 data-i18n="contactAddressTitle">Address</h3>
+            <p data-i18n="contactAddressText">15 Market Street, downtown</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="contactPhoneTitle">Phone</h3>
+            <p>+38 (099) 123 45 67</p>
+          </article>
+          <article class="info-card">
+            <h3 data-i18n="contactHoursTitle">Working hours</h3>
+            <p data-i18n="contactHoursText">Mon–Sun 11:00–23:00</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© 2026 Pizza Street</p>
+        <p data-i18n="footerText">Open every day from 11:00 to 23:00.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
